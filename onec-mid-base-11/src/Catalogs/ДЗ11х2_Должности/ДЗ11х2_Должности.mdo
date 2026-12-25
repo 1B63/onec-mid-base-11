@@ -7,14 +7,14 @@
     <listType typeId="85037b57-a914-4547-ad1f-2c6f2a9f9606" valueTypeId="62296f29-ce0e-4151-a557-202efaabedf5"/>
     <managerType typeId="359d1173-a0b9-4fe9-81bf-e653caa66d4c" valueTypeId="500033ec-9a30-4a06-b4e7-9524c7059795"/>
   </producedTypes>
-  <name>ДЗ11х2_Должность</name>
+  <name>ДЗ11х2_Должности</name>
   <synonym>
     <key>ru</key>
-    <value>Должность</value>
+    <value>Должности</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Catalog.ДЗ11х2_Должность.StandardAttribute.Code</inputByString>
-  <inputByString>Catalog.ДЗ11х2_Должность.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ДЗ11х2_Должности.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ДЗ11х2_Должности.StandardAttribute.Code</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
@@ -23,10 +23,14 @@
     <key>ru</key>
     <value>Должность</value>
   </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </listPresentation>
   <levelCount>2</levelCount>
   <foldersOnTop>true</foldersOnTop>
   <codeLength>9</codeLength>
-  <descriptionLength>50</descriptionLength>
+  <descriptionLength>25</descriptionLength>
   <codeType>String</codeType>
   <codeAllowedLength>Variable</codeAllowedLength>
   <checkUnique>true</checkUnique>
